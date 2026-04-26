@@ -1,0 +1,53 @@
+# ── Dataset (too large to push) ──────────────────────────────
+archive/
+archive (3)/
+leapGestRecog/
+*.zip
+*.tar.gz
+*.tar
+*.rar
+
+# ── Generated plot files in root folder ──────────────────────
+training_history.png
+confusion_matrix.png
+random_predictions.png
+
+# ── Python cache ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ── Virtual environments ──────────────────────────────────────
+venv/
+env/
+.env/
+.venv/
+
+# ── OS files ──────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE files ─────────────────────────────────────────────────
+.vscode/
+.idea/
+
+# ── Logs & temp ───────────────────────────────────────────────
+*.log
+*.tmp
+*.temp
+
+# ─────────────────────────────────────────────────────────────
+# ✅ Everything below is ALLOWED and will be pushed to GitHub
+# ─────────────────────────────────────────────────────────────
+# data_loader.py
+# model.py
+# train.py
+# evaluate.py
+# predict.py
+# requirements.txt
+# README.md
+# hand_gesture_cnn.keras   (only 4MB, safe to push)
+# evaluation_report/       (all plots and summary)
+# ─────────────────────────────────────────────────────────────

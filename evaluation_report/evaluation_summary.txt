@@ -1,0 +1,40 @@
+============================================================
+   HAND GESTURE RECOGNITION — EVALUATION REPORT
+   SkillCraft Technology — Task 04
+============================================================
+
+Dataset      : leapgestrecog (Kaggle - GTI-UPM)
+Total Images : 20,000
+Test Images  : 3,000
+Classes      : 10 gestures
+Model        : CNN (3 Conv Blocks + GlobalAvgPool)
+Image Size   : 32x32 grayscale
+
+------------------------------------------------------------
+OVERALL METRICS
+------------------------------------------------------------
+Test Accuracy        : 99.10%
+Weighted Precision   : 99.12%
+Weighted Recall      : 99.10%
+Weighted F1-Score    : 99.10%
+Avg Confidence       : 99.08%
+
+------------------------------------------------------------
+PER-CLASS REPORT
+------------------------------------------------------------
+              precision    recall  f1-score   support
+
+        Palm       0.97      1.00      0.99       300
+           L       0.99      1.00      0.99       300
+        Fist       0.99      1.00      1.00       300
+  Fist Moved       1.00      0.96      0.98       300
+       Thumb       1.00      1.00      1.00       300
+       Index       1.00      0.99      0.99       300
+          OK       1.00      1.00      1.00       300
+  Palm Moved       1.00      0.97      0.99       300
+           C       0.97      1.00      0.98       300
+        Down       1.00      1.00      1.00       300
+
+    accuracy                           0.99      3000
+   macro avg       0.99      0.99      0.99      3000
+weighted avg       0.99      0.99      0.99      3000
